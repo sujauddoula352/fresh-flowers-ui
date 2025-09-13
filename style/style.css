@@ -127,3 +127,24 @@ body {
 .offer_content span {
     color: red;
 }
+
+.services_content {
+    max-width: 70%;
+    display: flex;
+    padding: 100px 150px;
+    border-radius: 16px;
+    background: rgba(39, 39, 39, 0.05);
+    margin: 0 auto;
+    justify-content: space-around;
+    align-items: center;
+    box-sizing: 0;
+}
+
+.service {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    gap: 30px;
+    align-items: center;
+
+}

@@ -5,6 +5,11 @@
     font-family: Lato;
 }
 
+body {
+    margin: 0 auto;
+    background-color: rgba(243, 245, 247, 0.678);
+}
+
 .paraghap {
     color: rgba(39, 39, 39, 0.6);
     font-family: Lato;
@@ -30,16 +35,19 @@
 .container {
     height: 100vh;
     background-color: rgba(229, 84, 115, 0.1);
-    display: flex; 
+    display: flex;
     justify-content: space-between;
     padding: 0 240px;
     gap: 20px;
+    overflow: hidden;
 }
-.banner_content{
+
+.banner_content {
     display: flex;
     flex-direction: column;
     justify-content: center;
 }
+
 .banner_content h1 {
     font-size: 80px;
     margin-bottom: 32px;
@@ -50,4 +58,72 @@
     display: flex;
     padding-top: 20px;
     align-items: flex-end;
+}
+
+.Featured_container {
+    margin: 80px 0;
+    text-align: center;
+}
+
+.featured_card {
+    display: flex;
+    justify-content: center;
+    margin: 32px 0;
+    gap: 20px;
+
+}
+
+.featured_card .card {
+    width: 464px;
+    height: 500px;
+    border-radius: 300px 300px 0px 0px;
+
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    overflow: hidden;
+    box-shadow: 5px 12px 11px whitesmoke;
+}
+
+.bg {
+    background: rgba(167, 33, 98, 0.15);
+}
+
+.bg1 {
+    background: rgba(5, 151, 160, 0.15);
+}
+
+.bg2 {
+    background: rgba(71, 125, 17, 0.15);
+}
+
+.featured_card .card img {
+    display: flex;
+    margin-top: 70px;
+    align-items: end;
+    transition: transform 0.3s ease;
+}
+
+.featured_card .card img:hover {
+    transform: scale(1.1);
+}
+
+.offer_container {
+    display: flex;
+    gap: 40px;
+    justify-content: center;
+    background-color: rgba(229, 84, 115, 0.1);
+    align-items: center;
+    text-align: center;
+    margin: 80px 0;
+    padding: 50px;
+}
+
+.offer_content {
+    max-width: 50%;
+}
+
+.offer_content span {
+    color: red;
 }
